@@ -13,3 +13,7 @@ public:
         return res;
     }
 };
+/*
+" null "
+"         blue       42         "
+*/
